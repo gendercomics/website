@@ -6,9 +6,9 @@ FROM node:${NODE_VERSION}-slim AS base
 FROM base AS build
 WORKDIR /app
 
-COPY package.json pnpm-lock.yaml pnpm-workspace.yaml .npmrc ./
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 # Use pnpm via corepack for faster, reliable installs
-RUN corepack enable && corepack use pnpm@10.21.0 && pnpm install --no-frozen-lockfile
+RUN corepack enable && corepack use pnpm@11.29.0 && pnpm install --no-frozen-lockfile
 COPY . .
 
 ARG NUXT_PUBLIC_POSTHOG_KEY

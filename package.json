@@ -4,7 +4,7 @@
   "description": "GenderComics website",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@10.21.0",
+  "packageManager": "pnpm@11.29.0",
   "engines": {
     "node": ">=22.22.3 <23"
   },
@@ -34,6 +34,7 @@
     "zod": "^3.25.76"
   },
   "devDependencies": {
+    "@nuxt/devtools": "^4.3.0",
     "@nuxt/image": "^2.2.1",
     "@nuxt/test-utils": "^4.4.0",
     "@playwright/test": "^1.65.2",
