@@ -47,6 +47,10 @@ overrides:
   # shell-quote <1.11.0 has a quote() command injection (GHSA-pqg4-j6r4-53mv).
   # Pulled in by @nuxt/devtools > launch-editor (dev only), which allows ^1.8.4.
   shell-quote: ^1.11.0
+  # ws <8.23.0 has a memory-exhaustion DoS via unbounded automatic pong
+  # responses. Pulled in by @nuxt/content > socket.io-client > engine.io-client
+  # (dev-mode live reload only), which pins ~8.21.0.
+  engine.io-client>ws: ^8.23.0
   # NOT overridden: simple-git <4.0.1 (GHSA-x6jw-m9v5-85vh, GHSA-g4wm-2vf7-vfgr,
   # GHSA-858h-whjf-mvg5, GHSA-v5rq-49vh-5v5c). Only @nuxt/devtools (dev only)
   # uses it, and 3.x imports its default export, which 4.x removed, so forcing
