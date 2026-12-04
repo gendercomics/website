@@ -6,7 +6,7 @@
   "type": "module",
   "packageManager": "pnpm@10.21.0",
   "engines": {
-    "node": ">=20 <23"
+    "node": ">=22.22.3 <23"
   },
   "scripts": {
     "build-website": "nuxt build",
