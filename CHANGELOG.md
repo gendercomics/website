@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.1.2](https://github.com/gendercomics/website/compare/3.1.1...3.1.2) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** override vulnerable tar, glob and minimatch transitives ([#169](https://github.com/gendercomics/website/issues/169)) ([889fcb7](https://github.com/gendercomics/website/commit/889fcb759445aeb69cd207403d493b9c7f0bf7be))
+
 ## [3.1.1](https://github.com/gendercomics/website/compare/3.1.0...3.1.1) (2026-10-12)
 
 
