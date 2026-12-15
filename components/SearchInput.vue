@@ -100,8 +100,9 @@ function resetInput() {
 .reset-btn,
 .reset-btn-hover {
   position: relative;
-  top: 27px;
-  transform: translateY(-50%);
+  /* the row is as tall as the input (68px); centre the 50px icon in it
+     instead of a fixed offset that assumed a 54px input */
+  align-self: center;
   background: none;
   border: none;
   cursor: pointer;
